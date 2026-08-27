@@ -1,10 +1,10 @@
-﻿import { useEffect, useRef } from 'react'
+import { useEffect, useRef } from 'react'
 
 const stats = [
-  { num: '78.7K', label: 'Profile Views', desc: 'In 30 days on Wanderlust ISB' },
-  { num: '89.9%', label: 'Engagement Rate', desc: 'Rubrixcode Instagram growth' },
-  { num: '10K+', label: 'Event Reach', desc: "NASCON'24 campaign registrations" },
-  { num: '500K+', label: 'PKR Sponsorships', desc: "Secured via B2B outreach NASCON'23" },
+  { num: '3.4M+', label: 'Social Views', desc: 'Combined reach across channels in <2 mos' },
+  { num: '5,000+', label: 'LinkedIn Followers', desc: '82% organic growth in 30 days' },
+  { num: '1,000+', label: 'Qualified Leads', desc: 'Via enrolment campaigns' },
+  { num: '507.4K', label: 'Profile Views', desc: 'In 30 days on Wanderlust ISB' },
 ]
 
 export default function Hero() {
@@ -28,13 +28,11 @@ export default function Hero() {
       </div>
       <div className="hero-bg-text">EA</div>
       <div className="hero-left">
-        <div className="hero-eyebrow">Marketing &amp; Creatives Lead</div>
+        <div className="hero-eyebrow">Marketing Manager &amp; Creatives Lead</div>
         <h1 className="hero-name">Esha<br /><em>Aamir</em></h1>
         <p className="hero-title">Where Tech Literacy Meets Brand Storytelling</p>
         <p className="hero-desc">
-          A marketing professional with a software engineering backbone - uniquely positioned to
-          translate complex technical products into campaigns that humans actually care about.
-          78.7K+ views. 10,000+ event registrations. Zero guesswork.
+          Marketing professional with a software engineering background, positioned to bridge the gap between technical products and the audiences they serve. Currently leading multi-channel social strategy delivering 3.4M+ views, 5,000+ LinkedIn followers, and campaigns contributing 1,000+ qualified leads.
         </p>
         <div className="hero-ctas">
           <a href="#contact" className="btn-primary">Let's Work Together</a>

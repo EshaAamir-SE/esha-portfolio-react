@@ -1,7 +1,6 @@
 const skills = [
-  'Brand Development','Digital Campaigns','Instagram & LinkedIn','Content Strategy',
-  'Canva & Adobe Suite','Meta Business Suite','Event Marketing','B2B Copywriting',
-  'Google Analytics','Sponsorship Acquisition','Visual Storytelling','Technical Content',
+  'Brand & Campaign Strategy','Digital & Social Marketing','Figma & Canva Pro','Reels & Video Content',
+  'Instagram, TikTok, X, YT','Meta & Google Analytics','GoHighLevel & SEO','Copy & Visual Storytelling',
 ]
 
 export default function About() {
@@ -19,7 +18,7 @@ export default function About() {
           "Marketing without technical understanding is like building a bridge with no foundation - it looks fine until it falls."
         </div>
         <p className="about-text">
-          From scaling brand accounts to 1,200+ followers from scratch, to leading 360° marketing
+          From scaling multi-channel strategies to 3.4M+ views in under two months, to leading 360° marketing
           campaigns for 10,000-attendee tech conferences - I bring data-driven creativity and
           cross-functional fluency to every project.
         </p>

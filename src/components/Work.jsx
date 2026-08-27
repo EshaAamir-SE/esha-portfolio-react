@@ -1,4 +1,4 @@
-﻿import { useState, useEffect, useCallback } from 'react'
+import { useState, useEffect, useCallback } from 'react'
 
 const ExpandIcon = () => (
   <svg viewBox="0 0 24 24" fill="none" strokeWidth="2">
@@ -7,13 +7,18 @@ const ExpandIcon = () => (
 )
 
 const workItems = [
+  { category: 'analytics', title: 'LinkedIn Follower Highlights',  label: 'Analytics',    img: '/images/media_1787812317088.jpg' },
+  { category: 'analytics', title: 'Search & Visitor Growth',       label: 'Analytics',    img: '/images/media_1787812317092.jpg' },
+  { category: 'analytics', title: 'Multi-Channel Views (2.1M+)',   label: 'Analytics',    img: '/images/media_1787812317093.jpg' },
+  { category: 'analytics', title: 'Monthly Growth Report',         label: 'Analytics',    img: '/images/media_1787812317095.jpg' },
+  { category: 'analytics', title: 'Professional Dashboard Stats',  label: 'Analytics',    img: '/images/media_1787812317098.jpg' },
   { category: 'social',    title: 'Social Media Strategy',         label: 'Social Media', img: '/images/WhatsApp Image 2026-05-07 at 1.05.37 AM.jpeg' },
   { category: 'brand',     title: 'Brand Visual Identity',         label: 'Branding',     img: '/images/WhatsApp Image 2026-05-07 at 1.05.38 AM (1).jpeg' },
-  { category: 'campaign',  title: 'Campaign Creative',             label: 'Campaigns',    img: '/images/WhatsApp Image 2026-05-07 at 1.05.38 AM (2).jpeg' },
+  { category: 'creative',  title: 'Campaign Creative',             label: 'Creative',     img: '/images/WhatsApp Image 2026-05-07 at 1.05.38 AM (2).jpeg' },
   { category: 'creative',  title: 'Creative Direction',            label: 'Creative',     img: '/images/WhatsApp Image 2026-05-07 at 1.05.38 AM.jpeg' },
   { category: 'social',    title: 'Content Creation',              label: 'Social Media', img: '/images/WhatsApp Image 2026-05-07 at 1.05.39 AM (1).jpeg' },
   { category: 'brand',     title: 'Brand Storytelling',            label: 'Branding',     img: '/images/WhatsApp Image 2026-05-07 at 1.05.39 AM (2).jpeg' },
-  { category: 'campaign',  title: 'Event Campaign - NASCON',       label: 'Campaigns',    img: '/images/WhatsApp Image 2026-05-07 at 1.05.39 AM.jpeg' },
+  { category: 'creative',  title: 'Event Campaign - NASCON',       label: 'Creative',     img: '/images/WhatsApp Image 2026-05-07 at 1.05.39 AM.jpeg' },
   { category: 'creative',  title: 'Visual Design Output',          label: 'Creative',     img: '/images/WhatsApp Image 2026-05-07 at 1.05.40 AM (1).jpeg' },
   { category: 'social',    title: 'Wanderlust ISB - Reels & Posts',label: 'Social Media', img: '/images/WhatsApp Image 2026-05-07 at 1.05.40 AM (2).jpeg', link: 'https://www.instagram.com/wanderlust.isb.pk/' },
   { category: 'brand',     title: 'Rubrixcode Brand Growth',       label: 'Branding',     img: '/images/WhatsApp Image 2026-05-07 at 1.05.40 AM.jpeg', link: 'https://www.instagram.com/rubrixcode/' },
@@ -21,9 +26,9 @@ const workItems = [
 
 const filters = [
   { key: 'all', label: 'All Work' },
+  { key: 'analytics', label: 'Analytics' },
   { key: 'social', label: 'Social Media' },
   { key: 'brand', label: 'Branding' },
-  { key: 'campaign', label: 'Campaigns' },
   { key: 'creative', label: 'Creative' },
 ]
 
